@@ -1,0 +1,12 @@
+.tejerta {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    padding: 16px;
+
+}
+
+.imagen {
+    width: 100%;
+}
